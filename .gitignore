@@ -1,0 +1,29 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets — never commit tokens, webhook URLs, or app credentials
+.env
+.env.*
+!.env.example
+secrets.json
+config.local.*
+*.pem
+*.key
+
+# Local scratch / test artifacts
+scratch/
+tmp/
+*.log
+
+# clasp (Google Apps Script CLI) — kalau kamu pakai clasp untuk push Code.gs
+.clasp.json
+.clasprc.json
